@@ -8,7 +8,7 @@ gem 'puma', '~> 6.4'
 gem 'sqlite3', '~> 1.7'
 gem 'anthropic', '~> 0.1'
 gem 'httparty', '~> 0.21'
-gem 'json', '~> 2.7'
+gem 'json', '~> 2.19'
 gem 'sequel', '~> 5.75'
 gem 'rack', '~> 3.0'
 
